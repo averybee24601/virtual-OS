@@ -1,0 +1,8 @@
+{
+  "name": "GeminiOS 3.0",
+  "description": "A next-generation virtual web operating system powered by Gemini 3.0. Features a natural language interface capable of controlling system functions, managing files, and launching applications.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
